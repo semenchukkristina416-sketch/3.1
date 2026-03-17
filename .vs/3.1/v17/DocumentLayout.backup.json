@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Kristina\\Desktop\\\u043E\u043E\u043F\\3.1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{65A81D06-9436-4576-B54A-9A2B46E881D0}|3.1.vcxproj|C:\\Users\\Kristina\\Desktop\\\u043E\u043E\u043F\\3.1\\Rational.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{65A81D06-9436-4576-B54A-9A2B46E881D0}|3.1.vcxproj|solutionrelative:Rational.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{092D80B5-44D4-13A1-DDBF-514777D3684A}|..\\UnitTest6\\UnitTest6.vcxproj|C:\\Users\\Kristina\\Desktop\\\u043E\u043E\u043F\\3.1\\Rational.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{092D80B5-44D4-13A1-DDBF-514777D3684A}|..\\UnitTest6\\UnitTest6.vcxproj|solutionrelative:Rational.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{092D80B5-44D4-13A1-DDBF-514777D3684A}|..\\UnitTest6\\UnitTest6.vcxproj|C:\\Users\\Kristina\\Desktop\\\u043E\u043E\u043F\\3.1\\Pair.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{092D80B5-44D4-13A1-DDBF-514777D3684A}|..\\UnitTest6\\UnitTest6.vcxproj|solutionrelative:Pair.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65A81D06-9436-4576-B54A-9A2B46E881D0}|3.1.vcxproj|C:\\Users\\Kristina\\Desktop\\\u043E\u043E\u043F\\3.1\\Pair.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{65A81D06-9436-4576-B54A-9A2B46E881D0}|3.1.vcxproj|solutionrelative:Pair.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65A81D06-9436-4576-B54A-9A2B46E881D0}|3.1.vcxproj|C:\\Users\\Kristina\\Desktop\\\u043E\u043E\u043F\\3.1\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{65A81D06-9436-4576-B54A-9A2B46E881D0}|3.1.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{092D80B5-44D4-13A1-DDBF-514777D3684A}|..\\UnitTest6\\UnitTest6.vcxproj|C:\\Users\\Kristina\\Desktop\\\u043E\u043E\u043F\\UnitTest6\\UnitTest6.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Pair.cpp",
+              "DocumentMoniker": "C:\\Users\\Kristina\\Desktop\\\u043E\u043E\u043F\\3.1\\Pair.cpp",
+              "RelativeDocumentMoniker": "Pair.cpp",
+              "ToolTip": "C:\\Users\\Kristina\\Desktop\\\u043E\u043E\u043F\\3.1\\Pair.cpp",
+              "RelativeToolTip": "Pair.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-17T15:05:37.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Rational.h",
+              "DocumentMoniker": "C:\\Users\\Kristina\\Desktop\\\u043E\u043E\u043F\\3.1\\Rational.h",
+              "RelativeDocumentMoniker": "Rational.h",
+              "ToolTip": "C:\\Users\\Kristina\\Desktop\\\u043E\u043E\u043F\\3.1\\Rational.h",
+              "RelativeToolTip": "Rational.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-17T15:04:51.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Rational.cpp",
+              "DocumentMoniker": "C:\\Users\\Kristina\\Desktop\\\u043E\u043E\u043F\\3.1\\Rational.cpp",
+              "RelativeDocumentMoniker": "Rational.cpp",
+              "ToolTip": "C:\\Users\\Kristina\\Desktop\\\u043E\u043E\u043F\\3.1\\Rational.cpp",
+              "RelativeToolTip": "Rational.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-17T15:05:25.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Pair.h",
+              "DocumentMoniker": "C:\\Users\\Kristina\\Desktop\\\u043E\u043E\u043F\\3.1\\Pair.h",
+              "RelativeDocumentMoniker": "Pair.h",
+              "ToolTip": "C:\\Users\\Kristina\\Desktop\\\u043E\u043E\u043F\\3.1\\Pair.h",
+              "RelativeToolTip": "Pair.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-17T14:52:02.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\Kristina\\Desktop\\\u043E\u043E\u043F\\3.1\\main.cpp",
+              "RelativeDocumentMoniker": "main.cpp",
+              "ToolTip": "C:\\Users\\Kristina\\Desktop\\\u043E\u043E\u043F\\3.1\\main.cpp",
+              "RelativeToolTip": "main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-17T15:06:36.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UnitTest6.cpp",
+              "DocumentMoniker": "C:\\Users\\Kristina\\Desktop\\\u043E\u043E\u043F\\UnitTest6\\UnitTest6.cpp",
+              "RelativeDocumentMoniker": "..\\UnitTest6\\UnitTest6.cpp",
+              "ToolTip": "C:\\Users\\Kristina\\Desktop\\\u043E\u043E\u043F\\UnitTest6\\UnitTest6.cpp",
+              "RelativeToolTip": "..\\UnitTest6\\UnitTest6.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-17T15:13:16.82Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
